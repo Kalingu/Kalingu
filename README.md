@@ -1,16 +1,20 @@
-## Hi there 👋
+## 🚀 Featured AI / ML Projects
 
-<!--
-**Kalingu/Kalingu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### PM2.5 Forecasting – Kirulapone
+**Time Series Forecasting | Python | Machine Learning**  
+Built a time-series forecasting model to predict PM2.5 air pollution using real-world data.  
+🔗 https://github.com/Kalingu/pm25-forecast-kirulapone
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### APEX – Automatic Number Plate Detection (Contributor)
+**Computer Vision | Team Project**  
+Contributed to a team-based computer vision system for automatic number plate detection.  
+🔗 https://github.com/yukthinanasara/APEX-Plate-Detect
+
+---
+
+### Number Plate Detection – MLOps Pipeline (Contributor)
+**MLOps | Machine Learning**  
+Contributed to an ML pipeline project focused on model experimentation and lifecycle structuring.  
+🔗 https://github.com/yukthinanasara/numberplate-mlops-project
