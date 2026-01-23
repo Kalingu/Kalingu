@@ -14,7 +14,7 @@ Contributed to a team-based computer vision system for automatic number plate de
 
 ---
 
-###AI Finance Agent – OCR & LLM-Driven Personal Finance Insights
+### AI Finance Agent – OCR & LLM-Driven Personal Finance Insights
 **AI | OCR | LLM | Streamlit**
 Developed as an end-to-end AI personal finance tool combining receipt OCR, visual analytics, and a language model agent. The system extracts totals from receipts, categorizes expenses, visualizes spending trends, and provides contextual financial insights via an LLM.
 🔗 https://github.com/Kalingu/ai-finance-agent
