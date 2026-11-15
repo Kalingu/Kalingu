@@ -1,4 +1,4 @@
-## 🚀 Featured AI / ML Projects
+## 🚀 Featured AI / ML & Python Projects
 
 ### PM2.5 Forecasting – Kirulapone
 **Time Series Forecasting | Python | Machine Learning**  
@@ -7,14 +7,21 @@ Built a time-series forecasting model to predict PM2.5 air pollution using real-
 
 ---
 
-### APEX – Automatic Number Plate Detection (Contributor)
-**Computer Vision | Team Project**  
-Contributed to a team-based computer vision system for automatic number plate detection.  
-🔗 https://github.com/yukthinanasara/APEX-Plate-Detect
+### Python Contact Book
+**Python | Contact Management | Python Fundamentals**  
+Developed a simple contact management system with features to add, search, delete, and display contacts.  
+🔗 https://github.com/Kalingu/python-contact-book
 
 ---
 
-### AI Finance Agent – OCR & LLM-Driven Personal Finance Insights
-**AI | OCR | LLM | Streamlit**
-Developed as an end-to-end AI personal finance tool combining receipt OCR, visual analytics, and a language model agent. The system extracts totals from receipts, categorizes expenses, visualizes spending trends, and provides contextual financial insights via an LLM.
-🔗 https://github.com/Kalingu/ai-finance-agent
+### Student Marks Analyzer
+**Python | Data Analysis | Pandas**  
+Built a Python application to analyze student marks, calculate statistics, and identify students' pass/fail status.  
+🔗 https://github.com/Kalingu/python-student-marks-analyzer
+
+---
+
+### Python Number Guessing Game
+**Python | Game Logic | Random Module**  
+Developed an interactive number guessing game where players attempt to guess a randomly generated number within three attempts.  
+🔗 https://github.com/Kalingu/python-number-guessing-game
