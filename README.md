@@ -16,6 +16,14 @@ Built a Python application to analyze student marks, calculate statistics, and i
 
 ---
 
+### Spending Analyzer
+
+**Python | Data Analysis | Pandas | Matplotlib**
+Built a Python tool that loads expense data from a CSV file, calculates totals, category shares and top expenses, draws a spending chart, and lets users add new expenses.
+🔗 [https://github.com/Kalingu/Spending-Analyzer](https://github.com/Kalingu/Spending-Analyzer)
+
+---
+
 ### Python Number Guessing Game
 
 **Python | Game Logic | Random Module**
